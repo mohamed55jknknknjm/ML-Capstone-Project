@@ -4,6 +4,8 @@ End-to-end machine learning pipeline on the California Housing dataset: data ins
 
 Final report: [project_report.pdf](project_report.pdf)
 
+Google Colab notebook: [Open in Colab](https://colab.research.google.com/drive/1MUQK7G667p3wZSYHFcFOc-IIOqX6hK0Y?usp=sharing)
+
 ## Dataset
 
 California Housing (Kaggle), 20,640 rows and 10 columns. Each row is a census block group.
